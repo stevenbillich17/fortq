@@ -1,0 +1,60 @@
+{
+  "model": {
+    "name": "mobilebert_onnx",
+    "model_asset": "mobilebert_onnx/model.onnx"
+  },
+  "dataset": { "asset": "sample_data.txt" },
+  "benchmark_config": { "mode": "WARM", "k": 5 },
+  "folds": [
+    {
+      "fold_id": 0,
+      "message_count": 200,
+      "avg_char_count": 145.3,
+      "mean_ms": 34.368,
+      "median_ms": 18.659,
+      "p95_ms": 120.297,
+      "min_ms": 13.689,
+      "max_ms": 249.320
+    },
+    {
+      "fold_id": 1,
+      "message_count": 200,
+      "avg_char_count": 146.9,
+      "mean_ms": 35.434,
+      "median_ms": 18.257,
+      "p95_ms": 135.304,
+      "min_ms": 12.904,
+      "max_ms": 312.293
+    },
+    {
+      "fold_id": 2,
+      "message_count": 200,
+      "avg_char_count": 148.3,
+      "mean_ms": 35.916,
+      "median_ms": 18.876,
+      "p95_ms": 146.414,
+      "min_ms": 13.679,
+      "max_ms": 270.478
+    },
+    {
+      "fold_id": 3,
+      "message_count": 200,
+      "avg_char_count": 150.0,
+      "mean_ms": 35.700,
+      "median_ms": 18.727,
+      "p95_ms": 138.805,
+      "min_ms": 12.744,
+      "max_ms": 270.280
+    },
+    {
+      "fold_id": 4,
+      "message_count": 200,
+      "avg_char_count": 151.4,
+      "mean_ms": 37.331,
+      "median_ms": 18.576,
+      "p95_ms": 158.367,
+      "min_ms": 12.908,
+      "max_ms": 320.746
+    }
+  ]
+}

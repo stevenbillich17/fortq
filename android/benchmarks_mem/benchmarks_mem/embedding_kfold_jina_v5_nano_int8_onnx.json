@@ -1,0 +1,60 @@
+{
+  "model": {
+    "name": "jina_v5_nano_int8_onnx",
+    "model_asset": "jina_v5_nano_int8_onnx/model.onnx"
+  },
+  "dataset": { "asset": "sample_data.txt" },
+  "benchmark_config": { "mode": "WARM", "k": 5 },
+  "folds": [
+    {
+      "fold_id": 0,
+      "message_count": 200,
+      "avg_char_count": 145.3,
+      "mean_ms": 41.450,
+      "median_ms": 20.374,
+      "p95_ms": 162.455,
+      "min_ms": 15.313,
+      "max_ms": 347.455
+    },
+    {
+      "fold_id": 1,
+      "message_count": 200,
+      "avg_char_count": 146.9,
+      "mean_ms": 46.971,
+      "median_ms": 22.263,
+      "p95_ms": 176.523,
+      "min_ms": 15.848,
+      "max_ms": 491.751
+    },
+    {
+      "fold_id": 2,
+      "message_count": 200,
+      "avg_char_count": 148.3,
+      "mean_ms": 43.028,
+      "median_ms": 20.363,
+      "p95_ms": 195.016,
+      "min_ms": 15.205,
+      "max_ms": 337.296
+    },
+    {
+      "fold_id": 3,
+      "message_count": 200,
+      "avg_char_count": 150.0,
+      "mean_ms": 43.343,
+      "median_ms": 19.858,
+      "p95_ms": 165.731,
+      "min_ms": 12.144,
+      "max_ms": 474.275
+    },
+    {
+      "fold_id": 4,
+      "message_count": 200,
+      "avg_char_count": 151.4,
+      "mean_ms": 45.476,
+      "median_ms": 21.057,
+      "p95_ms": 193.758,
+      "min_ms": 12.585,
+      "max_ms": 459.641
+    }
+  ]
+}

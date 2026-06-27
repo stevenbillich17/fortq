@@ -1,0 +1,4 @@
+split,n_obs,mean_q,mean_c,delta_auprc,boot_ci_lo,boot_ci_hi,perm_p_two_sided,cohens_dz,p_tost,equivalence,mde_80pct_power,method,timestamp,encoder,comparison,verdict
+cv24,15,0.776371,0.777292,-0.000922,-0.029133,0.024435,0.950928,-0.0169,0.387899,not shown,0.042319,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:21:16,gte_small_onnx,entangled_minus_product,tied
+nat,15,0.713984,0.708783,0.005201,-0.021251,0.029419,0.704163,0.1018,0.505973,not shown,0.03974,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:21:16,gte_small_onnx,entangled_minus_product,tied
+pm,15,0.95369,0.955953,-0.002263,-0.011012,0.005941,0.659485,-0.1311,0.274562,not shown,0.013432,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:21:16,gte_small_onnx,entangled_minus_product,tied

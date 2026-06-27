@@ -1,0 +1,33 @@
+study,encoder,quantum,control,n_obs,mean_gap,sd_gap,delta_margin,p_tost,equivalence,mde_80pct_power,powered_for_A1_effect,timestamp
+kfold_2026-06-01,all_minilm_l6_v2,vqc-claqs,vqc-claqs-classical,5,-0.000606,0.001743,0.005,0.002436,EQUIVALENT,0.002897,True,2026-06-12T23:02:29
+kfold_2026-06-01,bge_small_en_v15_onnx,vqc-claqs,vqc-claqs-classical,5,0.00707,0.005498,0.005,0.77634,not shown,0.00914,True,2026-06-12T23:02:29
+kfold_2026-06-01,distilbert,vqc-claqs,vqc-claqs-classical,5,-0.001266,0.005026,0.005,0.086015,not shown,0.008356,True,2026-06-12T23:02:29
+kfold_2026-06-01,e5_small_v2_onnx,vqc-claqs,vqc-claqs-classical,5,0.002119,0.007118,0.005,0.208331,not shown,0.011834,False,2026-06-12T23:02:29
+kfold_2026-06-01,gte_small_onnx,vqc-claqs,vqc-claqs-classical,5,0.001671,0.004134,0.005,0.073049,not shown,0.006873,True,2026-06-12T23:02:29
+kfold_2026-06-01,jina_v5_nano_class_onnx,vqc-claqs,vqc-claqs-classical,5,-0.007095,0.027315,0.005,0.563921,not shown,0.045411,False,2026-06-12T23:02:29
+kfold_2026-06-01,tinybert,vqc-claqs,vqc-claqs-classical,5,-0.003797,0.01045,0.005,0.404813,not shown,0.017373,False,2026-06-12T23:02:29
+kfold_2026-06-01,all_minilm_l6_v2,qnn,vqc-claqs-classical,5,-0.000606,0.001742,0.005,0.00243,EQUIVALENT,0.002896,True,2026-06-12T23:02:29
+kfold_2026-06-01,bge_small_en_v15_onnx,qnn,vqc-claqs-classical,5,0.007096,0.005497,0.005,0.779012,not shown,0.009139,True,2026-06-12T23:02:29
+kfold_2026-06-01,distilbert,qnn,vqc-claqs-classical,5,-0.001266,0.005026,0.005,0.086005,not shown,0.008355,True,2026-06-12T23:02:29
+kfold_2026-06-01,e5_small_v2_onnx,qnn,vqc-claqs-classical,5,0.002118,0.007116,0.005,0.208204,not shown,0.01183,False,2026-06-12T23:02:29
+kfold_2026-06-01,gte_small_onnx,qnn,vqc-claqs-classical,5,0.001671,0.004135,0.005,0.073094,not shown,0.006874,True,2026-06-12T23:02:29
+kfold_2026-06-01,jina_v5_nano_class_onnx,qnn,vqc-claqs-classical,5,-0.007092,0.027313,0.005,0.563848,not shown,0.045407,False,2026-06-12T23:02:29
+kfold_2026-06-01,tinybert,qnn,vqc-claqs-classical,5,-0.003797,0.01045,0.005,0.404813,not shown,0.017373,False,2026-06-12T23:02:29
+kfold_2026-06-01,all_minilm_l6_v2,vqc-amp,vqc-claqs-classical,5,-0.004746,0.005647,0.005,0.462394,not shown,0.009389,True,2026-06-12T23:02:29
+kfold_2026-06-01,bge_small_en_v15_onnx,vqc-amp,vqc-claqs-classical,5,0.009321,0.011414,0.005,0.777534,not shown,0.018975,False,2026-06-12T23:02:29
+kfold_2026-06-01,distilbert,vqc-amp,vqc-claqs-classical,5,-0.003834,0.010317,0.005,0.406501,not shown,0.017151,False,2026-06-12T23:02:29
+kfold_2026-06-01,e5_small_v2_onnx,vqc-amp,vqc-claqs-classical,5,-0.001324,0.013987,0.005,0.294165,not shown,0.023253,False,2026-06-12T23:02:29
+kfold_2026-06-01,gte_small_onnx,vqc-amp,vqc-claqs-classical,5,0.002279,0.002241,0.005,0.026608,EQUIVALENT,0.003725,True,2026-06-12T23:02:29
+kfold_2026-06-01,jina_v5_nano_class_onnx,vqc-amp,vqc-claqs-classical,5,-0.016739,0.008378,0.005,0.982457,not shown,0.013929,False,2026-06-12T23:02:29
+kfold_2026-06-01,tinybert,vqc-amp,vqc-claqs-classical,5,-0.008445,0.014906,0.005,0.683703,not shown,0.02478,False,2026-06-12T23:02:29
+kfold_2026-06-01,all_minilm_l6_v2,vqc,vqc-claqs-classical,5,-0.036003,0.015321,0.005,0.994691,not shown,0.02547,False,2026-06-12T23:02:29
+kfold_2026-06-01,bge_small_en_v15_onnx,vqc,vqc-claqs-classical,5,-0.004716,0.02131,0.005,0.488819,not shown,0.035427,False,2026-06-12T23:02:29
+kfold_2026-06-01,distilbert,vqc,vqc-claqs-classical,5,-0.006339,0.009412,0.005,0.616856,not shown,0.015648,False,2026-06-12T23:02:29
+kfold_2026-06-01,e5_small_v2_onnx,vqc,vqc-claqs-classical,5,-0.008745,0.021743,0.005,0.64013,not shown,0.036148,False,2026-06-12T23:02:29
+kfold_2026-06-01,gte_small_onnx,vqc,vqc-claqs-classical,5,-0.007918,0.012366,0.005,0.687175,not shown,0.020558,False,2026-06-12T23:02:29
+kfold_2026-06-01,jina_v5_nano_class_onnx,vqc,vqc-claqs-classical,5,-0.026464,0.041854,0.005,0.842284,not shown,0.069582,False,2026-06-12T23:02:29
+kfold_2026-06-01,tinybert,vqc,vqc-claqs-classical,5,-0.010624,0.014444,0.005,0.783464,not shown,0.024012,False,2026-06-12T23:02:29
+claqs4_T2,bge_small_en_v15_onnx,vqc-claqs,vqc-claqs-classical,15,0.001886,0.010701,0.005,0.139333,not shown,0.008325,True,2026-06-12T23:02:29
+claqs4_T2,e5_small_v2_onnx,vqc-claqs,vqc-claqs-classical,15,-0.000152,0.011857,0.005,0.067819,not shown,0.009224,True,2026-06-12T23:02:29
+claqs4_T2,gte_small_onnx,vqc-claqs,vqc-claqs-classical,15,-0.001882,0.006218,0.005,0.036271,EQUIVALENT,0.004837,True,2026-06-12T23:02:29
+claqs4_T8_nested,gte_small_onnx,vqc-claqs,vqc-claqs-classical,15,-0.003413,0.012633,0.005,0.317069,not shown,0.009827,True,2026-06-12T23:02:29

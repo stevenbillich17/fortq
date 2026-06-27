@@ -1,0 +1,7 @@
+group,model_type,seed,n_params,auprc,auprc_ci_lo,auprc_ci_hi,f1,precision,recall,threshold_used,ckpt,git_sha,timestamp
+vqc_sparse,vqc-sparse,0,1002,0.902843,0.864928,0.9354,0.586592,0.963303,0.421687,0.836606,emb_vqc-sparse_s0.pt,044e821,2026-05-20T01:20:57
+vqc_sparse,vqc-sparse,1,1002,0.889722,0.855519,0.921826,0.810924,0.85022,0.7751,0.682532,emb_vqc-sparse_s1.pt,044e821,2026-05-20T01:21:06
+vqc_sparse,vqc-sparse,2,1002,0.894199,0.855606,0.926322,0.716418,0.941176,0.578313,0.807648,emb_vqc-sparse_s2.pt,044e821,2026-05-20T01:21:15
+classical_sparse,classical-sparse,0,1482,0.893732,0.855552,0.926395,0.786207,0.919355,0.686747,0.761991,emb_classical-sparse_s0.pt,044e821,2026-05-20T01:21:15
+classical_sparse,classical-sparse,1,1482,0.907083,0.874475,0.936531,0.806034,0.869767,0.751004,0.722836,emb_classical-sparse_s1.pt,044e821,2026-05-20T01:21:16
+classical_sparse,classical-sparse,2,1482,0.81101,0.762837,0.853935,0.738916,0.625,0.903614,0.718847,emb_classical-sparse_s2.pt,044e821,2026-05-20T01:21:16

@@ -1,0 +1,9 @@
+{
+  "manufacturer": "motorola",
+  "model": "motorola razr 50 ultra",
+  "sdk": 35,
+  "android_release": "15",
+  "cpu_abi": "arm64-v8a",
+  "total_ram_mb": 11383,
+  "processor_count": 8
+}

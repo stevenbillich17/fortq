@@ -1,0 +1,7 @@
+experiment,group,model,seed,n_qubits,n_chunks,q_depth,max_tokens,noise_p,val_auprc,val_precision,val_recall,val_f1,val_ece,val_brier,threshold,best_epoch,train_loss_final,train_time_per_epoch,n_params,time_seconds,ckpt,git_sha,timestamp
+trunc_1,vqc_noiseless,vqc-claqs,0,8,4,3,512,0.0,0.851294,0.826923,0.761062,0.792627,0.034268,0.183642,0.752424,9,0.058737,7.57,789922,90.85,emb_vqc-claqs_trunc1_s0.pt,abb3b1d,2026-05-23T15:29:17
+trunc_1,vqc_noiseless,vqc-claqs,1,8,4,3,512,0.0,0.843806,0.835165,0.672566,0.745098,0.119483,0.216307,0.776785,4,0.051278,7.4,789922,88.76,emb_vqc-claqs_trunc1_s1.pt,abb3b1d,2026-05-23T15:30:45
+trunc_1,vqc_noiseless,vqc-claqs,2,8,4,3,512,0.0,0.863116,0.939394,0.548673,0.692737,0.062224,0.176053,0.846717,9,0.047119,7.44,789922,89.23,emb_vqc-claqs_trunc1_s2.pt,abb3b1d,2026-05-23T15:32:15
+trunc_1,classical_control,vqc-claqs-classical,0,8,4,3,512,0.0,0.836748,0.921875,0.522124,0.666667,0.11096,0.195781,0.878313,10,0.072182,0.21,791930,2.48,emb_vqc-claqs-classical_trunc1_s0.pt,abb3b1d,2026-05-23T15:32:17
+trunc_1,classical_control,vqc-claqs-classical,1,8,4,3,512,0.0,0.840616,0.860759,0.60177,0.708333,0.065292,0.179349,0.803809,10,0.070459,0.21,791930,2.54,emb_vqc-claqs-classical_trunc1_s1.pt,abb3b1d,2026-05-23T15:32:20
+trunc_1,classical_control,vqc-claqs-classical,2,8,4,3,512,0.0,0.839265,0.887324,0.557522,0.684783,0.045703,0.177713,0.835378,9,0.062808,0.22,791930,2.64,emb_vqc-claqs-classical_trunc1_s2.pt,abb3b1d,2026-05-23T15:32:22

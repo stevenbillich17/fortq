@@ -1,0 +1,7 @@
+group,model_type,seed,n_params,auprc,auprc_ci_lo,auprc_ci_hi,f1,precision,recall,threshold_used,ckpt,git_sha,timestamp
+vqc_angle,vqc-angle,0,6762,0.907324,0.875267,0.935519,0.761446,0.951807,0.634538,0.791723,emb_vqc-angle_s0.pt,044e821,2026-05-20T00:13:17
+vqc_angle,vqc-angle,1,6762,0.913747,0.881259,0.94058,0.745763,0.939024,0.618474,0.848876,emb_vqc-angle_s1.pt,044e821,2026-05-20T00:13:26
+vqc_angle,vqc-angle,2,6762,0.907976,0.871427,0.939621,0.786885,0.94382,0.674699,0.801195,emb_vqc-angle_s2.pt,044e821,2026-05-20T00:13:36
+classical_angle,classical-angle,0,7242,0.925243,0.889871,0.953606,0.825607,0.916667,0.751004,0.701167,emb_classical-angle_s0.pt,044e821,2026-05-20T00:13:36
+classical_angle,classical-angle,1,7242,0.933199,0.907478,0.955601,0.73,0.966887,0.586345,0.828769,emb_classical-angle_s1.pt,044e821,2026-05-20T00:13:37
+classical_angle,classical-angle,2,7242,0.936237,0.910165,0.95744,0.834821,0.939698,0.751004,0.736073,emb_classical-angle_s2.pt,044e821,2026-05-20T00:13:37

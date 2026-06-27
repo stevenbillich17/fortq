@@ -1,0 +1,10 @@
+git_sha = 46c4a22   datasets_version = 4.8.5
+encoder = distilbert-base-uncased  max_turns=1  max_tokens=128
+ds_test_total_rows = 5083
+val_pos_rate                  = 0.4414  (ds['test'][:256] — pathological prefix)
+pristine_pool_natural_pos_rate= 0.0516  (rows 256..5083 — true ToxicChat-test rate)
+--- PM  (primary, isolates selection bias) ---
+  N=564  pos_rate=0.4415 (target 0.4414)  sha256=7a18bc74c18539f74bcf32fae0a42a28dddb1635e257a44cfd9d4df135ec02ee
+--- NAT (secondary, external validity) ---
+  N=2048 pos_rate=0.0527  sha256=1b6c739130e56ebd05319090b29b73c804a8ae3dc499064e1c5dda4f4430d601
+NOTE: ds['test'] is sorted by toxicity; the val prefix is 44.1%-positive vs ~5.2% for the real split. PM matches val so val->test isolates selection bias; NAT shows the true-prevalence picture (low AUPRC is expected — its random baseline ≈ prevalence).

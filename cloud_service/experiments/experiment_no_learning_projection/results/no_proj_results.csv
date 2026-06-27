@@ -1,0 +1,7 @@
+group,model_type,seed,n_params,auprc,auprc_ci_lo,auprc_ci_hi,f1,precision,recall,threshold_used,ckpt,git_sha,timestamp
+vqc_noiseless,vqc-claqs,0,418,0.735179,0.676225,0.792675,0.567839,0.758389,0.453815,0.740599,emb_vqc-claqs_s0.pt,044e821,2026-05-19T23:28:15
+vqc_noiseless,vqc-claqs,1,418,0.808981,0.757383,0.855861,0.669856,0.828402,0.562249,0.754885,emb_vqc-claqs_s1.pt,044e821,2026-05-19T23:28:16
+vqc_noiseless,vqc-claqs,2,418,0.708644,0.64554,0.766096,0.695804,0.616099,0.799197,0.704899,emb_vqc-claqs_s2.pt,044e821,2026-05-19T23:28:17
+classical_control,vqc-claqs-classical,0,2426,0.924635,0.896771,0.94752,0.783019,0.948571,0.666667,0.793484,emb_vqc-claqs-classical_s0.pt,044e821,2026-05-19T23:28:18
+classical_control,vqc-claqs-classical,1,2426,0.914945,0.884309,0.941538,0.792627,0.92973,0.690763,0.747739,emb_vqc-claqs-classical_s1.pt,044e821,2026-05-19T23:28:19
+classical_control,vqc-claqs-classical,2,2426,0.919759,0.890562,0.94371,0.707379,0.965278,0.558233,0.7979,emb_vqc-claqs-classical_s2.pt,044e821,2026-05-19T23:28:19

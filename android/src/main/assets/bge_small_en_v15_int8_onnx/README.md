@@ -1,0 +1,5 @@
+---
+license: mit
+base_model:
+- BAAI/bge-small-en-v1.5
+---

@@ -1,0 +1,86 @@
+{
+  "device": {
+    "manufacturer": "motorola",
+    "model": "motorola razr 50 ultra",
+    "sdk": 35,
+    "release": "15"
+  },
+  "model": {
+    "name": "all_minilm_l6_v2_onnx",
+    "model_asset": "all_minilm_l6_v2_onnx/model.onnx",
+    "vocab_asset": "all_minilm_l6_v2_onnx/vocab.txt",
+    "model_loaded": true
+  },
+  "dataset": {
+    "asset": "sample_data.txt",
+    "message_count": 1000,
+    "avg_chars": 148.385,
+    "avg_tokens": 38.664
+  },
+  "benchmark_config": {
+    "mode": "WARM",
+    "runs": 5
+  },
+  "per_run_stats": [
+    {
+      "run_id": 1,
+      "mean_ms": 13.136,
+      "median_ms": 6.196,
+      "p95_ms": 58.909,
+      "min_ms": 2.705,
+      "max_ms": 168.787,
+      "std_dev_ms": 21.588,
+      "heap_peak_mb": 30.829,
+      "native_heap_peak_mb": 133.466
+    },
+    {
+      "run_id": 2,
+      "mean_ms": 14.847,
+      "median_ms": 6.985,
+      "p95_ms": 66.574,
+      "min_ms": 3.156,
+      "max_ms": 168.887,
+      "std_dev_ms": 24.239,
+      "heap_peak_mb": 30.957,
+      "native_heap_peak_mb": 133.268
+    },
+    {
+      "run_id": 3,
+      "mean_ms": 15.689,
+      "median_ms": 6.964,
+      "p95_ms": 70.503,
+      "min_ms": 4.072,
+      "max_ms": 169.472,
+      "std_dev_ms": 25.568,
+      "heap_peak_mb": 31.491,
+      "native_heap_peak_mb": 133.307
+    },
+    {
+      "run_id": 4,
+      "mean_ms": 16.041,
+      "median_ms": 6.966,
+      "p95_ms": 70.211,
+      "min_ms": 4.348,
+      "max_ms": 185.153,
+      "std_dev_ms": 26.247,
+      "heap_peak_mb": 31.092,
+      "native_heap_peak_mb": 133.264
+    },
+    {
+      "run_id": 5,
+      "mean_ms": 104.485,
+      "median_ms": 46.287,
+      "p95_ms": 428.871,
+      "min_ms": 5.680,
+      "max_ms": 2033.065,
+      "std_dev_ms": 184.512,
+      "heap_peak_mb": 31.586,
+      "native_heap_peak_mb": 132.902
+    }
+  ],
+  "cross_run": {
+    "mean_ms": 32.840,
+    "std_ms": 40.067,
+    "cv_pct": 122.01
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "model": {
+    "name": "bge_small_en_v15_int8_onnx",
+    "vocab_asset": "bge_small_en_v15_int8_onnx/vocab.txt"
+  },
+  "dataset": { "asset": "sample_data.txt" },
+  "benchmark_config": { "mode": "WARM", "k": 5 },
+  "folds": [
+    {
+      "fold_id": 0,
+      "message_count": 200,
+      "avg_char_count": 145.3,
+      "mean_ms": 0.290,
+      "median_ms": 0.123,
+      "p95_ms": 1.188,
+      "min_ms": 0.082,
+      "max_ms": 2.404
+    },
+    {
+      "fold_id": 1,
+      "message_count": 200,
+      "avg_char_count": 146.9,
+      "mean_ms": 0.299,
+      "median_ms": 0.127,
+      "p95_ms": 1.216,
+      "min_ms": 0.080,
+      "max_ms": 2.520
+    },
+    {
+      "fold_id": 2,
+      "message_count": 200,
+      "avg_char_count": 148.3,
+      "mean_ms": 0.302,
+      "median_ms": 0.127,
+      "p95_ms": 1.479,
+      "min_ms": 0.071,
+      "max_ms": 2.584
+    },
+    {
+      "fold_id": 3,
+      "message_count": 200,
+      "avg_char_count": 150.0,
+      "mean_ms": 0.298,
+      "median_ms": 0.124,
+      "p95_ms": 1.396,
+      "min_ms": 0.081,
+      "max_ms": 2.361
+    },
+    {
+      "fold_id": 4,
+      "message_count": 200,
+      "avg_char_count": 151.4,
+      "mean_ms": 0.311,
+      "median_ms": 0.125,
+      "p95_ms": 1.428,
+      "min_ms": 0.070,
+      "max_ms": 2.534
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+experiment,model,seed,n_qubits,noise_type,noise_param,eval_noise_p,repeat,val_auprc,val_precision,val_recall,val_f1,val_ece,val_brier,threshold,best_epoch,train_loss_final,train_time_per_epoch,time_seconds,git_sha,timestamp
+ablation_dead_vqc,vqc-claqs-classical,0,8,none,0.0,,0,0.839275,0.855263,0.575221,0.687831,0.130758,0.226197,0.850992,5,0.074522,0.19,2.25,5e43b36,2026-05-17T18:42:39
+ablation_dead_vqc,vqc-claqs-classical,1,8,none,0.0,,0,0.84968,0.863014,0.557522,0.677419,0.146132,0.23244,0.863272,6,0.080992,0.19,2.24,5e43b36,2026-05-17T18:42:41
+ablation_dead_vqc,vqc-claqs-classical,2,8,none,0.0,,0,0.838126,0.884058,0.539823,0.67033,0.041805,0.168121,0.80093,6,0.068553,0.18,2.18,5e43b36,2026-05-17T18:42:43

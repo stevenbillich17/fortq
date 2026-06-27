@@ -1,0 +1,16 @@
+split,n_obs,mean_q,mean_c,delta_auprc,boot_ci_lo,boot_ci_hi,perm_p_two_sided,cohens_dz,p_tost,equivalence,mde_80pct_power,method,timestamp,encoder,q_depth,bonf_alpha,bonf_pass,holm_rank,holm_pass,verdict
+cv24,15,0.804303,0.81725,-0.012947,-0.025481,-0.000316,0.072693,-0.4969,0.871428,not shown,0.020268,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,1,0.01,False,3,False,tied
+nat,15,0.747093,0.7497,-0.002608,-0.025699,0.020329,0.832275,-0.0562,0.42229,not shown,0.036093,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,1,,,,,
+pm,15,0.960351,0.959124,0.001228,-0.004173,0.006436,0.668762,0.114,0.098201,not shown,0.008379,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,1,,,,,
+cv24,15,0.800305,0.81725,-0.016945,-0.029598,-0.004099,0.021118,-0.6564,0.952615,not shown,0.020083,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,2,0.01,False,2,False,classical sig. better
+nat,15,0.754079,0.7497,0.004379,-0.00874,0.018349,0.558533,0.1526,0.467185,not shown,0.022316,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,2,,,,,
+pm,15,0.958751,0.959124,-0.000372,-0.004016,0.002809,0.836853,-0.0534,0.011153,EQUIVALENT,0.005428,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,2,,,,,
+cv24,15,0.808982,0.81725,-0.008268,-0.01793,0.002457,0.163696,-0.3781,0.714044,not shown,0.01701,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,4,0.01,False,5,False,tied
+nat,15,0.76298,0.7497,0.013279,-0.004826,0.030882,0.191223,0.3608,0.800836,not shown,0.028632,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:40,gte_small_onnx,4,,,,,
+pm,15,0.962728,0.959124,0.003604,-0.000614,0.00905,0.207825,0.365,0.29633,not shown,0.007681,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,4,,,,,
+cv24,15,0.802561,0.81725,-0.014689,-0.034187,0.001796,0.151855,-0.4062,0.84152,not shown,0.028128,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,8,0.01,False,4,False,tied
+nat,15,0.740967,0.7497,-0.008733,-0.029189,0.012098,0.435547,-0.2061,0.631011,not shown,0.032958,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,8,,,,,
+pm,15,0.957632,0.959124,-0.001492,-0.009261,0.006205,0.719971,-0.0931,0.205422,not shown,0.012469,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,8,,,,,
+cv24,15,0.796057,0.81725,-0.021193,-0.037417,-0.007646,0.013794,-0.6951,0.970589,not shown,0.023717,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,16,0.01,False,1,False,classical sig. better
+nat,15,0.753526,0.7497,0.003826,-0.01268,0.018973,0.6427,0.1209,0.443897,not shown,0.02462,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,16,,,,,
+pm,15,0.960711,0.959124,0.001588,-0.002534,0.006837,0.617126,0.1618,0.099629,not shown,0.00763,"fold-level paired AUPRC (n=15), exact sign-flip perm",2026-06-23T23:05:41,gte_small_onnx,16,,,,,

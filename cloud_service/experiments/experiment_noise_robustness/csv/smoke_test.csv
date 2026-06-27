@@ -1,0 +1,4 @@
+experiment,model,seed,n_qubits,noise_type,noise_param,eval_noise_p,repeat,val_auprc,val_f1,val_ece,val_brier,threshold,time_seconds,git_sha,timestamp
+exp3_embedding_gaussian,vqc-claqs,0,8,gaussian_embedding,0.0,,0,0.864128,0.78481,0.072628,0.160017,0.524908,0.331,ab97359,2026-05-11T15:32:46
+exp3_embedding_gaussian,vqc-claqs,0,8,gaussian_embedding,0.1,,0,0.842649,0.764228,0.072992,0.167837,0.483549,0.303,ab97359,2026-05-11T15:32:46
+exp3_embedding_gaussian,vqc-claqs,0,8,gaussian_embedding,0.1,,1,0.822984,0.746888,0.038591,0.173838,0.51128,0.314,ab97359,2026-05-11T15:32:46

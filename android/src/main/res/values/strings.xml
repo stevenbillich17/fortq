@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">QScanner</string>
+    <string name="accessibility_service_label">QScanner WhatsApp Classifier</string>
+    <string name="accessibility_service_description">Reads WhatsApp messages to classify them using on-device ML</string>
+</resources>
